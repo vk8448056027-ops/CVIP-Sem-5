@@ -1,0 +1,112 @@
+input_file: C:\Users\Aman\OneDrive\Documents\AIS\ais-2023-02-02.csv
+input_format: csv
+rows_loaded: 1048575
+source_dimensions: (1048575, 17)
+source_columns: ['mmsi', 'base_date_time', 'longitude', 'latitude', 'sog', 'cog', 'heading', 'vessel_name', 'imo', 'call_sign', 'vessel_type', 'status', 'length', 'width', 'draft', 'cargo', 'transceiver']
+source_first_10_rows: [{'mmsi': 367501540, 'base_date_time': '02-02-2023 00:00', 'longitude': -79.95347, 'latitude': 25.45818, 'sog': 15.3, 'cog': 22.7, 'heading': 28.0, 'vessel_name': 'OSG ENDURANCE', 'imo': 'IMO9441477', 'call_sign': 'WDF9078', 'vessel_type': 31.0, 'status': 0.0, 'length': 42.0, 'width': 11.0, 'draft': 5.5, 'cargo': 52.0, 'transceiver': 'A'}, {'mmsi': 367631990, 'base_date_time': '02-02-2023 00:00', 'longitude': -90.24427, 'latitude': 29.96512, 'sog': 0.0, 'cog': 317.8, 'heading': nan, 'vessel_name': 'ROBERT', 'imo': nan, 'call_sign': 'WDH5840', 'vessel_type': 31.0, 'status': 0.0, 'length': 17.0, 'width': 7.0, 'draft': nan, 'cargo': 52.0, 'transceiver': 'A'}, {'mmsi': 368207090, 'base_date_time': '02-02-2023 00:00', 'longitude': -89.29541, 'latitude': 29.0736, 'sog': 23.9, 'cog': 36.4, 'heading': nan, 'vessel_name': 'CAPT. BOB MOORE', 'imo': nan, 'call_sign': 'WDM4514', 'vessel_type': 50.0, 'status': nan, 'length': 18.0, 'width': 6.0, 'draft': nan, 'cargo': 50.0, 'transceiver': 'A'}, {'mmsi': 636021195, 'base_date_time': '02-02-2023 00:00', 'longitude': -79.57462, 'latitude': 25.54783, 'sog': 11.2, 'cog': 186.8, 'heading': 185.0, 'vessel_name': 'AQUAHONOR', 'imo': 'IMO9925136', 'call_sign': '5LCT2', 'vessel_type': 80.0, 'status': 0.0, 'length': 274.0, 'width': 48.0, 'draft': 9.5, 'cargo': 80.0, 'transceiver': 'A'}, {'mmsi': 367688580, 'base_date_time': '02-02-2023 00:00', 'longitude': -94.96796, 'latitude': 29.64709, 'sog': 8.6, 'cog': 342.6, 'heading': nan, 'vessel_name': 'MATTHEW', 'imo': 'IMO8635461', 'call_sign': 'WDI3464', 'vessel_type': 31.0, 'status': 12.0, 'length': 20.0, 'width': 7.0, 'draft': nan, 'cargo': 57.0, 'transceiver': 'A'}, {'mmsi': 316007566, 'base_date_time': '02-02-2023 00:00', 'longitude': -122.92067, 'latitude': 49.19281, 'sog': 0.0, 'cog': 241.8, 'heading': nan, 'vessel_name': 'PORT FRASER', 'imo': nan, 'call_sign': 'CZ3230', 'vessel_type': 37.0, 'status': nan, 'length': 11.0, 'width': 3.0, 'draft': 1.5, 'cargo': 57.0, 'transceiver': 'A'}, {'mmsi': 367626250, 'base_date_time': '02-02-2023 00:00', 'longitude': -81.4786, 'latitude': 30.63097, 'sog': 0.0, 'cog': 0.0, 'heading': 77.0, 'vessel_name': 'ENDEAVOUR', 'imo': nan, 'call_sign': 'WDH5271', 'vessel_type': 37.0, 'status': nan, 'length': 12.0, 'width': nan, 'draft': nan, 'cargo': nan, 'transceiver': 'B'}, {'mmsi': 367702780, 'base_date_time': '02-02-2023 00:00', 'longitude': -122.77031, 'latitude': 45.58753, 'sog': 0.0, 'cog': 246.4, 'heading': 317.0, 'vessel_name': 'SARAH', 'imo': 'IMO9824887', 'call_sign': 'WDI4859', 'vessel_type': 31.0, 'status': 0.0, 'length': 23.0, 'width': nan, 'draft': nan, 'cargo': 52.0, 'transceiver': 'A'}, {'mmsi': 366701350, 'base_date_time': '02-02-2023 00:00', 'longitude': -80.26153, 'latitude': 32.30949, 'sog': 4.7, 'cog': 231.4, 'heading': 230.0, 'vessel_name': 'ROBERT', 'imo': nan, 'call_sign': 'WCV2718', 'vessel_type': 31.0, 'status': 0.0, 'length': 24.0, 'width': 8.0, 'draft': nan, 'cargo': 31.0, 'transceiver': 'A'}, {'mmsi': 367305380, 'base_date_time': '02-02-2023 00:00', 'longitude': -88.03551, 'latitude': 30.69992, 'sog': 0.0, 'cog': 18.1, 'heading': nan, 'vessel_name': 'MR DAVID', 'imo': nan, 'call_sign': 'WDD8980', 'vessel_type': 31.0, 'status': 0.0, 'length': 23.0, 'width': 9.0, 'draft': nan, 'cargo': 57.0, 'transceiver': 'A'}]
+source_dtypes:
+  mmsi: int64
+  base_date_time: str
+  longitude: float64
+  latitude: float64
+  sog: float64
+  cog: float64
+  heading: float64
+  vessel_name: str
+  imo: str
+  call_sign: str
+  vessel_type: float64
+  status: float64
+  length: float64
+  width: float64
+  draft: float64
+  cargo: float64
+  transceiver: str
+source_missing_values:
+  mmsi: 0
+  base_date_time: 0
+  longitude: 0
+  latitude: 0
+  sog: 2743
+  cog: 153660
+  heading: 534761
+  vessel_name: 1719
+  imo: 653594
+  call_sign: 132090
+  vessel_type: 10733
+  status: 333528
+  length: 91190
+  width: 196002
+  draft: 688351
+  cargo: 288777
+  transceiver: 0
+duplicate_rows: 22
+timestamp_samples: ['02-02-2023 00:00', '02-02-2023 00:00', '02-02-2023 00:00', '02-02-2023 00:00', '02-02-2023 00:00']
+timestamp_format_observed: %d-%m-%Y %H:%M (inferred from source samples)
+duplicate_rows_removed: 22
+invalid_mmsi_rows_removed: 0
+invalid_timestamp_rows_removed: 0
+invalid_latitude_rows_removed: 0
+invalid_longitude_rows_removed: 0
+invalid_sog_values_set_missing: 0
+invalid_cog_values_set_missing: 0
+invalid_heading_values_set_missing: 0
+rows_after_cleaning: 1048553
+rows_removed_total: 22
+vessel_count: 12245
+time_start: 2023-02-02 00:00:00
+time_end: 2023-02-02 15:50:00
+cleaned_missing_values:
+  mmsi: 0
+  base_datetime: 0
+  lon: 0
+  lat: 0
+  sog: 2743
+  cog: 153657
+  heading: 534752
+  vessel_name: 1719
+  imo: 653579
+  call_sign: 132088
+  vessel_type: 10733
+  status: 333523
+  length: 91187
+  width: 195997
+  draft: 688337
+  cargo: 288775
+  transceiver: 0
+  lat_was_missing: 0
+  lon_was_missing: 0
+  sog_was_missing: 0
+  cog_was_missing: 0
+  heading_was_missing: 0
+  vessel_type_was_missing: 0
+  status_was_missing: 0
+  length_was_missing: 0
+  width_was_missing: 0
+  draft_was_missing: 0
+  cargo_was_missing: 0
+  time_diff_seconds: 12245
+  time_gap: 0
+  distance_from_previous_km: 12245
+  implied_speed_knots: 12251
+  abnormal_jump: 0
+  hour: 0
+  day_of_week: 0
+  cog_sin: 153657
+  cog_cos: 153657
+  heading_sin: 534752
+  heading_cos: 534752
+valid_rows_with_missing_attributes: 789715
+time_gaps_over_1_hour: 906
+abnormal_jumps_over_102_2_knots: 406
+sog_over_50_knots_review: 5
+maximum_observed_sog_knots: 80.2
+valid_sog_range_knots: [0, 102.2]
+valid_cog_range_degrees: [0, 359.9]
+valid_heading_range_degrees: [0, 359]
+attribution_note: Filtered vessels are candidates for further analysis only; proximity does not establish responsibility.
+spill_filter: Not run: supply spill latitude, longitude, and timestamp to enable candidate filtering.
+geojson_trajectory_features: 11993
+visualizations: ['ais_vessel_locations.png', 'records_per_mmsi.png', 'speed_distribution.png', 'ais_records_over_time.png', 'individual_vessel_trajectory.png']
+folium_available: False
+visualization_note: Folium is not installed; static PNG visualizations were generated. Install folium to also generate interactive HTML maps.

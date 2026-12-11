@@ -1,0 +1,8 @@
+rows_loaded: 1048575
+rows_after_cleaning: 1048553
+rows_removed: 22
+duplicate_rows_removed: 22
+missing_indicators_added: 11
+vessel_count: 12245
+time_start: 2023-02-02 00:00:00
+time_end: 2023-02-02 15:50:00
